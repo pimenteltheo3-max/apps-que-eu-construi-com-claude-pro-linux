@@ -22,7 +22,7 @@ Versão 0.3.0 · Arquivo: `mangohud-clone_0.3.0_amd64.deb`
 
 ### PC Remote: controle do PC pelo Android
 Cliente Android para controlar o computador pelo celular.
-Arquivo: `pc-remote-android.apk` e `pc-remote_2.upvlm800.2.0_amd64.deb`
+Arquivo: `pc-remote-android.apk` e `pc-remote_2.2.0_amd64.deb`
 
 ### Visualizador de Fotos: Ver fotos do PC e Celular.
 Abre pastas de fotos de ambos os dispositivos e os sincroniza.
