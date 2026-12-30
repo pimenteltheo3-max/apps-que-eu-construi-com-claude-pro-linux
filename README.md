@@ -26,7 +26,7 @@ Arquivo: `pc-remote-android.apk`
 
 ### Visualizador de Fotos: Ver fotos do PC e Celular.
 Abre pastas de fotos de ambos os dispositivos e os sincroniza.
-Arquivo: 'visualizador-fotos_1.2.0-1_all.deb'
+Arquivo: `visualizador-fotos_1.2.0-1_all.deb`
 
 
 ## Como instalar
