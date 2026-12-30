@@ -24,6 +24,11 @@ Versão 0.3.0 · Arquivo: `mangohud-clone_0.3.0_amd64.deb`
 Cliente Android para controlar o computador pelo celular.
 Arquivo: `pc-remote-android.apk`
 
+### Visualizador de Fotos: Ver fotos do PC e Celular.
+Abre pastas de fotos de ambos os dispositivos e os sincroniza.
+Arquivo: 'visualizador-fotos_1.2.0-1_all.deb'
+
+
 ## Como instalar
 
 Baixe o arquivo na página de [Releases](../../releases) e instale com:
